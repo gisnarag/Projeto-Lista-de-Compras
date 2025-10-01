@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet"/>
+    
+    <link rel = "stylesheet" href="./style.css"/> 
+    <title>Lista de Compras</title>
+</head>
+
+<body>
+
+    <div class="logo-container">
+        <img src="./assets/Vector.png" alt="Vector logo">
+        <img src="./assets/quicklist.png" alt="Quick logo">
+    </div>
+
+    <div class="back-link-container">
+        <a href="" id="back-link">&larr; Voltar</a>
+    </div>
+    
+    <div class="container">
+        <h1>Compras da Semana</h1>
+    </div>
+
+    <form id="form"> 
+        <input type="text" placeholder="Adicione um novo item" id="name">
+        <button type="submit" id="btn">Adicionar Item</button>
+    </form>
+
+    <ul>
+        <li id="bread-option" class="food-option">
+            <input type="checkbox" id="bread" value="bread">
+            <label for="bread">
+                Pão de forma
+            </label>
+            <button class="delete-icon" type="button" >
+                <img src="./assets/icon-delete.png" alt="Icon delete">
+            </button>
+        </li>
+
+        <li id="coffe-option" class="food-option">
+            <input type="checkbox" id="black-coffe" value="black-coffe"> 
+            <label for="black-coffe">
+                Café preto 
+            </label>
+            <button class="delete-icon" type="button">
+                <img src="./assets/icon-delete.png" alt="Icon delete">
+            </button>
+        </li>
+
+        <li id="orange-juice-option" class="food-option">
+            <input type="checkbox" id="orange-juice" value="orange-juice">
+            <label for="orange-juice">
+                Suco de laranja
+            </label>
+            <button class="delete-icon" type="button">
+                <img src="./assets/icon-delete.png" alt="Icon delete">
+            </button>
+        </li>
+
+        <li id="cookie-option" class="food-option">
+            <input type="checkbox" name="cookie" value="cookie">
+            <label for="cookie">
+                Bolacha
+            </label>
+            <button class="delete-icon" type="button">
+                <img src="./assets/icon-delete.png" alt="Icon delete">
+            </button>
+        </li>  
+    </ul>
+
+    <script src="scripts.js"></script>  
+</body>
+</html>

@@ -1,0 +1,154 @@
+:root {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    --background-primary: #f4f5fb;
+    --background-secondary: #FFFFFF; 
+    --color-brand: #CA3884; 
+    --color-brand-hover: #A52C6B;
+    --color-danger: #C93847;
+    --content-primary: #080B12; 
+    --content-secondary: #374151; 
+    --content-tertiary: #9CA3AF; 
+    --always-white: #FFFFFF; 
+    --border-primary: #D1D5DB; 
+    --border-hover: #B9C2D0; 
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-primary);
+}
+
+h1 {
+    color: var(--content-primary); 
+    font-size: 24px; 
+    line-height: 32px;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;
+    padding-left: 350px;
+    margin-bottom: 40px;
+}
+
+.food-option {
+  list-style: none; /* remove o marcador da li */
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--border-primary);
+  background-color: var(--always-white); 
+  padding: 8px;
+  font-size: 15px;
+  padding-left: 350px;
+  margin-bottom: 20px; 
+  border-radius: 10px;
+}
+
+.food-option:first-child {
+    margin-top: 40px;
+}
+
+#form {
+    display: flex;
+    padding-left: 350px;
+    margin-bottom: 20px;
+    padding-right: 100px;
+}
+
+#btn {
+    background-color: var(--color-brand);
+    color: var(--always-white);
+    border-radius: 10px;
+    border-width: 0;
+    width: 120px;
+    height: 30px;
+    cursor: pointer; 
+    margin-left: 10px;
+}
+
+/* muda a cor enquanto o botão está pressionado */
+#btn:active {
+    background-color: var(--color-brand-hover); 
+}
+
+input[type="checkbox"] {
+  cursor: pointer;
+}
+
+label {
+  cursor: pointer;
+}
+
+#name {
+    background-color: var(--always-white);
+    border: 2px solid var(--border-hover);  
+    color: var(--content-primary);    
+    border-radius: 10px;
+    border-width: 2px;
+    width: 300px;
+    padding-left: 10px;
+}   
+
+/* muda a cor do texto que aparece dentro do placeholder. */
+#name::placeholder { 
+    color: var(--border-hover); 
+    opacity: 1;
+}
+
+/*aplica o estilo enquanto o input está selecionado. */
+#name:focus { 
+    border-color: var(--color-brand);
+    outline: none; /* remove o contorno padrão do navegador */
+}
+
+.custom-checkbox {
+    display: flex;
+    border-radius: 10px;
+    width: 450px;
+    height: 50px;
+    padding-top: 15px;
+} 
+
+.logo-container {
+    display: flex;
+    padding-top: 30px;
+    justify-content: center;
+    gap: 5px;
+}
+
+#back-link {
+    color: var(--color-brand);
+    text-decoration: none;
+}
+
+#back-link:hover {
+    color: var(--color-brand-hover);
+}
+
+.back-link-container {
+    display: flex;
+    margin-top: 50px;
+    padding-left: 350px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.icon {
+    display: flex;
+    padding-right: 250px;
+}
+
+.delete-icon {
+    width: 30px;
+    height: 30px;
+    cursor: pointer; 
+    margin-left: 10px;
+    background-color: var(--always-white);
+}
